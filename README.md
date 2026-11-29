@@ -6,22 +6,22 @@
 [Archives](./archives) the number of doms in the website every day, using GitHub Actions.
 
 <!-- BEGIN -->
-Last updated at 2026-11-28T07:27:09.318Z
+Last updated at 2026-11-29T06:58:56.845Z
 
 url | doms
 :- | -:
-https://www.sina.com.cn | 3026
-https://en.wikipedia.org/wiki/Main_Page | 2359
-https://www.yahoo.com | 2033
-http://xinhuanet.com | 1929
+https://www.sina.com.cn | 3014
+https://en.wikipedia.org/wiki/Main_Page | 2343
+https://www.yahoo.com | 2034
+http://xinhuanet.com | 1933
 https://zoom.us | 1871
 https://www.shopify.com | 1800
 https://www.360.cn | 1536
 https://www.wikipedia.org | 1213
-https://www.office.com | 1036
+https://www.office.com | 1043
 https://www.microsoft.com | 915
 https://www.netflix.com | 897
-https://www.sohu.com | 758
+https://www.sohu.com | 754
 https://www.okezone.com | 695
 https://www.jd.com/?country=USA | 653
 https://www.qq.com | 514
@@ -34,7 +34,7 @@ https://www.instagram.com | 236
 https://panda.tv | 168
 https://www.google.com | 126
 https://vk.com | 112
-https://www.google.com/search?q=justjavac | 101
+https://www.google.com/search?q=justjavac | 94
 https://live.com | 70
 https://www.amazon.com | 42
 https://www.alipay.com | 40
