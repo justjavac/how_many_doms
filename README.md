@@ -6,29 +6,29 @@
 [Archives](./archives) the number of doms in the website every day, using GitHub Actions.
 
 <!-- BEGIN -->
-Last updated at 2026-12-06T07:04:36.148Z
+Last updated at 2026-12-07T07:41:59.143Z
 
 url | doms
 :- | -:
-https://www.sina.com.cn | 3038
-https://en.wikipedia.org/wiki/Main_Page | 2353
-https://www.yahoo.com | 2132
+https://www.sina.com.cn | 3040
+https://en.wikipedia.org/wiki/Main_Page | 2381
+https://www.yahoo.com | 2187
 https://www.shopify.com | 2104
 https://zoom.us | 1930
-http://xinhuanet.com | 1921
+http://xinhuanet.com | 1928
 https://www.360.cn | 1536
 https://www.wikipedia.org | 1213
 https://www.microsoft.com | 1153
-https://www.office.com | 1043
-https://www.amazon.com | 1019
+https://www.office.com | 1044
+https://www.amazon.com | 1030
 https://www.netflix.com | 892
-https://www.sohu.com | 782
+https://www.sohu.com | 790
 https://www.okezone.com | 695
 https://www.jd.com/?country=USA | 653
-https://www.qq.com | 514
+https://www.qq.com | 516
 https://www.youtube.com | 419
-https://www.baidu.com | 403
-https://www.facebook.com | 376
+https://www.baidu.com | 410
+https://www.facebook.com | 375
 https://www.tmall.com | 300
 https://taobao.com | 292
 https://www.instagram.com | 236
