@@ -6,35 +6,35 @@
 [Archives](./archives) the number of doms in the website every day, using GitHub Actions.
 
 <!-- BEGIN -->
-Last updated at 2026-12-13T13:00:28.609Z
+Last updated at 2026-12-14T13:41:31.509Z
 
 url | doms
 :- | -:
-https://www.sina.com.cn | 3041
-https://en.wikipedia.org/wiki/Main_Page | 2330
-https://www.yahoo.com | 2204
+https://www.sina.com.cn | 3035
+https://en.wikipedia.org/wiki/Main_Page | 2398
+https://www.yahoo.com | 2198
 https://www.shopify.com | 2089
-http://xinhuanet.com | 1947
 https://zoom.us | 1945
+http://xinhuanet.com | 1943
 https://www.360.cn | 1536
 https://www.wikipedia.org | 1216
 https://www.microsoft.com | 1192
 https://www.office.com | 1045
-https://www.amazon.com | 936
+https://www.amazon.com | 943
 https://www.netflix.com | 892
-https://www.sohu.com | 788
+https://www.sohu.com | 741
 https://www.okezone.com | 695
 https://www.jd.com/?country=USA | 653
-https://www.qq.com | 516
+https://www.qq.com | 520
 https://www.youtube.com | 419
 https://www.baidu.com | 403
-https://www.facebook.com | 378
+https://www.facebook.com | 376
 https://www.tmall.com | 300
 https://taobao.com | 292
-https://www.instagram.com | 236
+https://www.instagram.com | 235
 https://www.google.com | 129
 https://vk.com | 112
-https://www.google.com/search?q=justjavac | 111
+https://www.google.com/search?q=justjavac | 106
 https://live.com | 70
 https://www.alipay.com | 40
 https://www.baidu.com/s?ie=UTF-8&wd=justjavac | 10
