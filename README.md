@@ -6,23 +6,22 @@
 [Archives](./archives) the number of doms in the website every day, using GitHub Actions.
 
 <!-- BEGIN -->
-Last updated at 2026-12-19T04:50:38.234Z
+Last updated at 2026-12-20T04:39:23.469Z
 
 url | doms
 :- | -:
-https://www.sina.com.cn | 3035
-https://en.wikipedia.org/wiki/Main_Page | 2323
-https://www.yahoo.com | 2209
+https://www.sina.com.cn | 3023
+https://en.wikipedia.org/wiki/Main_Page | 2315
+https://www.yahoo.com | 2157
 https://www.shopify.com | 2073
 https://zoom.us | 1946
-http://xinhuanet.com | 1945
+http://xinhuanet.com | 1933
 https://www.360.cn | 1536
 https://www.wikipedia.org | 1216
 https://www.microsoft.com | 1216
-https://www.office.com | 1191
-https://www.amazon.com | 972
+https://www.office.com | 1167
 https://www.netflix.com | 889
-https://www.sohu.com | 764
+https://www.sohu.com | 786
 https://www.okezone.com | 695
 https://www.jd.com/?country=USA | 647
 https://www.qq.com | 516
@@ -34,8 +33,9 @@ https://taobao.com | 292
 https://www.instagram.com | 236
 https://vk.com | 138
 https://www.google.com | 129
-https://www.google.com/search?q=justjavac | 106
+https://www.google.com/search?q=justjavac | 108
 https://live.com | 70
+https://www.amazon.com | 42
 https://www.alipay.com | 40
 https://www.baidu.com/s?ie=UTF-8&wd=justjavac | 10
 https://weibo.com | 9
